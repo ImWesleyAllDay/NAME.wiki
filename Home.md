@@ -1,2 +1,8 @@
-Welcome to the NAME wiki!
-way ahead of you
+# Brainstorm
+* The problem
+* the solution
+* design
+* important info.
+* format
+* how to do it
+* collaborate
